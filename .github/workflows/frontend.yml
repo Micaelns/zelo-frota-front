@@ -59,7 +59,7 @@ jobs:
           TAG=$(echo "${{ github.ref_name }}" | sed 's#release-##')
           echo "TAG=$TAG" >> $GITHUB_ENV
 
-      - name: Build Docker Image
+      - name: Build Docker Image ${{ env.VITE_API_URL }}
         run: |
           docker build \
             --build-arg VITE_API_URL=${{ env.VITE_API_URL }} \
