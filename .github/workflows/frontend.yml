@@ -44,6 +44,8 @@ jobs:
         run: npm test
 
       - name: Build
+        env:
+          VITE_API_URL: https://zelo-frota-api-hlg.micaelnsouza.app.br/api
         run: npm run build
 
       - name: Login Azure
